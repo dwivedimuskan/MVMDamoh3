@@ -4661,7 +4661,7 @@ hr.title-line {
 }
 
 .bg-black4 {
-    background-color: var(--black-color4) !important
+    background-color: #5330ab !important;
 }
 
 .bg-black5 {
@@ -8173,7 +8173,7 @@ ol.wp-block-rss {
     font-weight: 600;
     font-size: 14px;
     font-family: var(--title-font);
-    color: var(--title-color);
+    color: rgb(59, 3, 102);
     letter-spacing: -0.02em;
     text-transform: uppercase
 }
@@ -8520,7 +8520,7 @@ ol.wp-block-rss {
 
 .header-top {
     padding: 9px 0;
-    background-color: var(--title-color)
+    background-color: #e3a02d;
 }
 
 .dropdown-link {
