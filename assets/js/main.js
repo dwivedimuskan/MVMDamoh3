@@ -19,18 +19,18 @@
     if (
         window.addEventListener("load", (function () {
             t(".preloader").fadeOut(),
-            new WOW({
-                boxClass: "wow",
-                animateClass: "animated",
-                offset: 0,
-                mobile: !1,
-                live: !0
-            }).init()
+                new WOW({
+                    boxClass: "wow",
+                    animateClass: "animated",
+                    offset: 0,
+                    mobile: !1,
+                    live: !0
+                }).init()
         })),
 
         t(document).on("click", ".preloaderCls", (function (e) {
             e.preventDefault(),
-            t(".preloader").hide()
+                t(".preloader").hide()
         })),
 
         t.fn.thmobilemenu = function (e) {
@@ -56,9 +56,9 @@
 
                     t(n).each((function () {
                         t(this).hasClass(a.subMenuToggleClass) &&
-                        (t(this).removeClass(a.subMenuToggleClass),
-                        t(this).css("display", "none"),
-                        t(this).parent().removeClass(a.subMenuParentToggle))
+                            (t(this).removeClass(a.subMenuToggleClass),
+                                t(this).css("display", "none"),
+                                t(this).parent().removeClass(a.subMenuParentToggle))
                     }))
                 }
 
@@ -79,9 +79,9 @@
                         e.preventDefault();
                         n = t(this).parent();
                         (o = n.children("ul")).length > 0 &&
-                        (n.toggleClass(a.subMenuParentToggle),
-                        o.slideToggle(a.toggleSpeed),
-                        o.toggleClass(a.subMenuToggleClass))
+                            (n.toggleClass(a.subMenuParentToggle),
+                                o.slideToggle(a.toggleSpeed),
+                                o.toggleClass(a.subMenuToggleClass))
                     }))
                 }));
 
@@ -106,15 +106,15 @@
         t(window).scroll((function () {
             t(this).scrollTop() > 100
                 ? (t(".sticky-wrapper").addClass("sticky"),
-                   t(".category-menu").addClass("close-category"))
+                    t(".category-menu").addClass("close-category"))
                 : (t(".sticky-wrapper").removeClass("sticky"),
-                   t(".category-menu").removeClass("close-category"))
+                    t(".category-menu").removeClass("close-category"))
         })),
 
         t(".menu-expand").each((function () {
             t(this).on("click", (function (e) {
                 e.preventDefault(),
-                t(".category-menu").toggleClass("open-category")
+                    t(".category-menu").toggleClass("open-category")
             }))
         })),
 
@@ -151,8 +151,8 @@
 
         jQuery(a).on("click", (function (t) {
             return t.preventDefault(),
-            jQuery("html, body").animate({ scrollTop: 0 }, 750),
-            !1
+                jQuery("html, body").animate({ scrollTop: 0 }, 750),
+                !1
         }))
     }
 
@@ -248,7 +248,7 @@
         }
 
         t(".slider-area").length > 0 &&
-        t(".slider-area").closest(".container").parent().addClass("arrow-wrap")
+            t(".slider-area").closest(".container").parent().addClass("arrow-wrap")
     }));
 
     t("[data-ani]").each((function () {
@@ -273,51 +273,51 @@
 
     t(window).on("load", (function () {
         t(".hero-thumb-tab").length &&
-        t(".hero-slider4").length &&
-        function (e, a) {
-            var n = t(e).find(".tab-btn"),
-                o = t('<span class="indicator"></span>').appendTo(e),
-                s = t(a).map((function () {
-                    return this.swiper
-                })).get();
+            t(".hero-slider4").length &&
+            function (e, a) {
+                var n = t(e).find(".tab-btn"),
+                    o = t('<span class="indicator"></span>').appendTo(e),
+                    s = t(a).map((function () {
+                        return this.swiper
+                    })).get();
 
-            n.on("click", (function (a) {
-                a.preventDefault();
-                var n = t(this),
-                    o = n.index();
-                n.addClass("active").siblings().removeClass("active");
-                c(n, t(e));
-                s.forEach((function (t) {
-                    t && t.slideToLoop(o)
-                }))
-            }));
+                n.on("click", (function (a) {
+                    a.preventDefault();
+                    var n = t(this),
+                        o = n.index();
+                    n.addClass("active").siblings().removeClass("active");
+                    c(n, t(e));
+                    s.forEach((function (t) {
+                        t && t.slideToLoop(o)
+                    }))
+                }));
 
-            s.forEach((function (a) {
-                a && a.on("slideChange", (function () {
-                    var o = a.realIndex,
-                        s = n.eq(o);
-                    s.addClass("active").siblings().removeClass("active");
-                    c(s, t(e))
-                }))
-            }));
+                s.forEach((function (a) {
+                    a && a.on("slideChange", (function () {
+                        var o = a.realIndex,
+                            s = n.eq(o);
+                        s.addClass("active").siblings().removeClass("active");
+                        c(s, t(e))
+                    }))
+                }));
 
-            var i = s[0]?.realIndex || 0,
-                r = n.eq(i);
+                var i = s[0]?.realIndex || 0,
+                    r = n.eq(i);
 
-            function c(t, e) {
-                var a = t.position(),
-                    n = parseInt(t.css("margin-top"), 10) || 0,
-                    s = parseInt(t.css("margin-left"), 10) || 0;
+                function c(t, e) {
+                    var a = t.position(),
+                        n = parseInt(t.css("margin-top"), 10) || 0,
+                        s = parseInt(t.css("margin-left"), 10) || 0;
 
-                o.css("--height-set", t.outerHeight() + "px");
-                o.css("--width-set", t.outerWidth() + "px");
-                o.css("--pos-y", a.top + n + "px");
-                o.css("--pos-x", a.left + s + "px")
-            }
+                    o.css("--height-set", t.outerHeight() + "px");
+                    o.css("--width-set", t.outerWidth() + "px");
+                    o.css("--pos-y", a.top + n + "px");
+                    o.css("--pos-x", a.left + s + "px")
+                }
 
-            r.addClass("active").siblings().removeClass("active");
-            c(r, t(e))
-        }(".hero-thumb-tab", ".hero-slider4")
+                r.addClass("active").siblings().removeClass("active");
+                c(r, t(e))
+            }(".hero-thumb-tab", ".hero-slider4")
     }));
 
     var i, r, c,
@@ -458,10 +458,10 @@
 
             "top-half" === o
                 ? (t(s).css("padding-bottom", r + n + "px"),
-                   c.css("margin-top", "-" + n + "px"))
+                    c.css("margin-top", "-" + n + "px"))
                 : "bottom-half" === o &&
-                  (t(s).css("padding-top", i + n + "px"),
-                   c.css("margin-bottom", "-" + n + "px"))
+                (t(s).css("padding-top", i + n + "px"),
+                    c.css("margin-bottom", "-" + n + "px"))
         }))
     };
 
@@ -479,22 +479,25 @@
             var n = t(e).isotope({
                 itemSelector: ".filter-item",
                 filter: "*",
-                masonry: { columnWidth: 1 }
+                layoutMode: "masonry",
+                masonry: {
+                    columnWidth: ".th-course-single",
+                    horizontalOrder: true
+                }
             });
 
             t(a).on("click", "button", (function () {
                 var e = t(this).attr("data-filter");
-                n.isotope({ filter: e })
+                n.isotope({ filter: e });
             }));
 
             t(a).on("click", "button", (function (e) {
                 e.preventDefault();
                 t(this).addClass("active");
-                t(this).siblings(".active").removeClass("active")
-            }))
+                t(this).siblings(".active").removeClass("active");
+            }));
         }
     }));
-
     t(".masonary-active, .woocommerce-Reviews .comment-list").imagesLoaded((function () {
         var e = ".masonary-active, .woocommerce-Reviews .comment-list";
 
@@ -570,12 +573,12 @@
 
                 s < 0
                     ? (clearInterval(o),
-                       e.addClass("expired"),
-                       e.find(".message").css("display", "block"))
+                        e.addClass("expired"),
+                        e.find(".message").css("display", "block"))
                     : (n(".day").html(i),
-                       n(".hour").html(r),
-                       n(".minute").html(c),
-                       n(".seconds").html(l))
+                        n(".hour").html(r),
+                        n(".minute").html(c),
+                        n(".seconds").html(l))
             }), 1e3)
         }))
     };
