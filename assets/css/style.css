@@ -13548,6 +13548,23 @@ ul.comment-list .th-comment-item:has(.children) .th-post-comment {
     padding-top: 145px
 }
 
+/* Remove Purple Shadow from Hero Banner */
+
+.hero-5,
+.hero-5 .hero-inner,
+.hero-5 .th-hero-bg,
+.hero-5 .th-hero-bg .thumb {
+    box-shadow: none !important;
+}
+
+.hero-5 .th-hero-bg::before,
+.hero-5 .th-hero-bg::after,
+.hero-5 .hero-inner::before,
+.hero-5 .hero-inner::after {
+    box-shadow: none !important;
+    background-image: none !important;
+}
+
 @media(max-width: 991px) {
     .hero-5 {
         padding-top: 135px
