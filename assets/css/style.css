@@ -31998,15 +31998,20 @@ span.select2-selection.select2-selection--single:focus {
 
 
 /* Mobile */
+/* Hide Complete Circle Text and Background */
 @media (max-width: 767px) {
 
-    #hero .swiper-slide,
-    #hero .hero-inner {
-        min-height: 450px !important;
-        height: 450px !important;
+    .hero-slider5 .about-experience-tag,
+    .hero-slider5 .circle-title-anime {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+    }
+
+    .hero-slider5 .about-tag {
+        display: none !important;
     }
 }
-
 
 /* =========================================
    MVM QUICK LINK CARDS - PREMIUM DESIGN
@@ -32843,4 +32848,120 @@ span.select2-selection.select2-selection--single:focus {
 /* Remove extra widget spacing */
 .mvm-footer .footer-widget {
     margin-bottom: 0 !important;
+}
+
+
+@media (max-width: 767px) {
+
+    /* Footer spacing */
+    .mvm-footer .widget-area {
+        padding: 30px 0 25px;
+    }
+
+    .mvm-footer .widget-area > .container > .row {
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 25px;
+    }
+
+    /* Logo - Center and Bigger */
+    .mvm-footer .widget-area > .container > .row > div:first-child {
+        width: 100%;
+        text-align: center;
+    }
+
+    .mvm-footer .about-logo {
+        text-align: center;
+        margin-bottom: 22px;
+    }
+
+    .mvm-footer .about-logo img {
+        width: 210px;
+        max-width: 85%;
+        height: auto;
+    }
+
+    /* Contact Details */
+    .mvm-footer .footer-contact-list {
+        text-align: left;
+        gap: 13px;
+    }
+
+    /* Quick Links + Working Days - Side by Side */
+    .mvm-footer .widget-area > .container > .row > div:nth-child(2),
+    .mvm-footer .widget-area > .container > .row > div:nth-child(3) {
+        width: 50%;
+        flex: 0 0 50%;
+    }
+
+    .mvm-footer .widget-area > .container > .row > div:nth-child(2) {
+        padding-right: 8px;
+    }
+
+    .mvm-footer .widget-area > .container > .row > div:nth-child(3) {
+        padding-left: 8px;
+    }
+
+    /* Newsletter - Last */
+    .mvm-footer .widget-area > .container > .row > div:nth-child(4) {
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    /* Headings */
+    .mvm-footer .widget_title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    /* Links */
+    .mvm-footer .menu li {
+        margin-bottom: 10px;
+    }
+
+    .mvm-footer .menu li a {
+        font-size: 13px;
+    }
+
+    /* Working Days */
+    .mvm-footer .menu li {
+        overflow-wrap: anywhere;
+    }
+
+    /* Newsletter */
+    .mvm-footer .newsletter-form,
+    .mvm-footer .newsletter-form .form-group,
+    .mvm-footer .newsletter-form .form-control {
+        width: 100%;
+    }
+
+    /* Social Icons */
+    .mvm-footer .footer-social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+    }
+
+    /* Copyright */
+    .mvm-footer .copyright-wrap {
+        padding: 15px 0;
+    }
+
+    .mvm-footer .copyright-wrap .col-lg-10,
+    .mvm-footer .copyright-wrap .col-lg-2 {
+        width: 100%;
+        text-align: center !important;
+    }
+
+    .mvm-footer .copyright-text {
+        font-size: 11px;
+        line-height: 1.8;
+        text-align: center;
+    }
+
+    .mvm-footer .footer-sitemap {
+        justify-content: center;
+        margin-top: 8px;
+    }
 }
