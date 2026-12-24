@@ -30329,6 +30329,16 @@ span.select2-selection.select2-selection--single:focus {
     margin-bottom: -0.3em;
 }
 
+.meta-box img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.box-name a{
+    margin-left: -10px;
+}
+
 .course-card .box-title {
     font-weight: 700;
     letter-spacing: -0.02em;
