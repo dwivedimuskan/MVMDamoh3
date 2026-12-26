@@ -32376,6 +32376,54 @@ span.select2-selection.select2-selection--single:focus {
     }
 }
 
+@media (min-width: 1025px) {
+
+    .principal-wrap {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .principal-wrap .faq-img-box2,
+    .principal-wrap .faq-content-wrap {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .principal-wrap .faq-img-box2 .img1,
+    .principal-wrap .faq-img-box2 .thumb {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        transform: none !important;
+    }
+
+    .principal-wrap .faq-img-box2 img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    .principal-wrap .faq-content-wrap {
+        margin-top: 60px !important;
+        padding: 30px 45px 50px !important;
+    }
+
+    .principal-wrap .title-area {
+        max-width: 100% !important;
+    }
+
+    .principal-wrap .principal-title {
+        font-size: 30px !important;
+        white-space: nowrap;
+        max-width: 100% !important;
+    }
+
+}
 
     /* Sirf lagbhag 80% zoom par (1366px screen) */
     @media (min-width: 1600px) and (max-width: 1800px) {
