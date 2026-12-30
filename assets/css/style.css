@@ -1,5 +1,6 @@
 :root {
     --theme-color: #1CB098;
+    --theme-color: #1CB098;
     --theme-color2: #FFBF00;
     --title-color: #050c44;
     --body-color: #556377;
@@ -1909,7 +1910,7 @@ textarea.style2 {
 }
 
 .form-group.style-border3 i {
-    color: var(--body-color);
+    color: white;
     top: 20px;
     background: rgba(0, 0, 0, 0)
 }
@@ -33867,4 +33868,1164 @@ TABLET AND MOBILE
 
 #contact-sec{
     padding-bottom: 40px;
+}
+
+
+/* CAPTCHA Section */
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+/* CAPTCHA Code */
+.captcha-box #captchaCode {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 115px;
+    height: 50px;
+    padding: 0 15px;
+    background: #f3f0ff;
+    border: 1px dashed #6b4eff;
+    border-radius: 5px;
+    color: #251f17;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    font-style: italic;
+    user-select: none;
+}
+
+/* Refresh Button */
+.captcha-box button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    background: #6b4eff;
+    color: #fff !important;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.captcha-box button:hover {
+    background: #251f17;
+    transform: rotate(20deg);
+}
+
+/* CAPTCHA Input */
+.captcha-box input {
+    flex: 1;
+    min-width: 180px;
+    height: 50px;
+    padding: 0 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    font-size: 15px;
+}
+
+.captcha-box input:focus {
+    border-color: #6b4eff;
+    box-shadow: 0 0 0 3px rgba(107, 78, 255, 0.1);
+}
+
+/* Submit and Reset Buttons */
+.mvm-feedback-form .form-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.mvm-feedback-form .form-btn .th-btn {
+    min-width: 130px;
+    justify-content: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .captcha-box {
+        gap: 8px;
+    }
+
+    .captcha-box #captchaCode {
+        min-width: 95px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .captcha-box button {
+        width: 45px;
+        height: 45px;
+    }
+
+    .captcha-box input {
+        flex-basis: 100%;
+        min-width: 100%;
+        height: 45px;
+    }
+
+    .mvm-feedback-form .form-btn {
+        gap: 10px;
+    }
+}
+
+
+/* MVM Information Section */
+.info {
+    width: 100%;
+    max-width: 1100px;
+    margin: 25px auto 35px;
+    padding: 30px 35px;
+    background: #ffffff;
+    border: 2px solid purple;
+    border-left: 6px solid #d5b63c;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    color: #333333 !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    /* text-align: justify;
+    letter-spacing: 0.1px;
+    word-spacing: 1px; */
+}
+
+
+/* Text Styling */
+.info strong,
+.info b {
+    color: #176354;
+    font-weight: 600;
+}
+
+/* Hover Effect */
+.info {
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.info:hover {
+    box-shadow: 0 8px 25px rgba(23, 99, 84, 0.13);
+    border-color: #d5b63c;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .info {
+        padding: 25px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .info {
+        width: 100%;
+        margin: 15px auto 25px;
+        padding: 18px 16px;
+
+        border-width: 1px;
+        border-left-width: 5px;
+        border-radius: 9px;
+
+        font-size: 13px;
+        line-height: 1.8;
+        text-align: left;
+        word-spacing: 0;
+    }
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;500&display=swap");
+
+/* Theme: mandir arch. Colors yahan se badlein */
+.info {
+    --purple: #4b1f6f;
+    --gold-light: #f0c95c;
+    --gold: #c89b2c;
+    --paper: #fdfaff;
+    --ink: #2e2638;
+
+    position: relative;
+    display: flow-root;
+    box-sizing: border-box;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 48px;
+    background: var(--paper);
+    border: 1px solid #eadbb5;
+    border-bottom: 6px solid var(--purple);
+    border-radius: 16px;
+    color: var(--ink);
+    font: 400 1.125rem/1.85 "Mukta", system-ui, sans-serif;
+    text-align: left;
+}
+
+/* Bada decorative quote mark */
+.info::before {
+    content: "\201C";
+    position: absolute;
+    bottom: -40px;
+    right: 28px;
+    font: 10rem/1 "Marcellus", Georgia, serif;
+    color: var(--gold);
+    opacity: .3;
+    pointer-events: none;
+}
+
+/* Photo + name: text iske side mein wrap hoga */
+.info .img-sec {
+    float: left;
+    width: 280px;
+    margin: 0 44px 20px 0;
+    text-align: center;
+}
+
+/* Arch shape photo with golden outline */
+.info .img-sec img {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: top;
+    border: 6px solid #fff;
+    border-radius: 140px 140px 12px 12px;
+    outline: 2px solid var(--gold);
+    outline-offset: 6px;
+    box-shadow: 0 18px 30px -14px rgba(75, 31, 111, .45);
+    transition: outline-offset .3s ease, outline-color .3s ease;
+}
+
+.info .img-sec:hover img {
+    outline-offset: 10px;
+    outline-color: var(--gold-light);
+}
+
+/* Name */
+.info .img-sec h2 {
+    margin: 24px 0 0;
+    font: 400 1.6rem/1.3 "Marcellus", Georgia, serif;
+    color: var(--purple);
+}
+
+/* Qualification */
+.info .img-sec span {
+    display: block;
+    font-size: .95rem;
+    color: #6f617d;
+}
+
+/* Designation plate */
+.info .img-sec h2:last-of-type {
+    margin-top: 14px;
+    padding: 10px 12px;
+    background: var(--purple);
+    border-top: 3px solid var(--gold-light);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1.05rem;
+}
+
+/* Tablet aur mobile */
+@media (max-width: 768px) {
+    .info {
+        margin: 24px 12px;
+        padding: 32px 22px;
+        font-size: 1.05rem;
+    }
+
+    .info .img-sec {
+        float: none;
+        width: min(260px, 90%);
+        margin: 0 auto 28px;
+    }
+
+    .info::before {
+        font-size: 6rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .info .img-sec img {
+        transition: none;
+    }
+}
+
+/* Heading banner: dono headings milkar ek plate banti hain */
+.info > h4,
+.info > h2 {
+    display: flow-root;
+    margin: 0;
+    padding-inline: 28px;
+    background: var(--purple);
+    border-left: 6px solid var(--gold);
+}
+
+.info > h4 {
+    padding-top: 20px;
+    border-radius: 0 16px 0 0;
+    font: 500 1.1rem/1.4 "Mukta", system-ui, sans-serif;
+    color: var(--gold-light);
+}
+
+.info > h2 {
+    margin-bottom: 24px;
+    padding-top: 2px;
+    padding-bottom: 22px;
+    border-radius: 0 0 16px 0;
+    font: 400 clamp(1.6rem, 3vw, 2.3rem)/1.3 "Marcellus", Georgia, serif;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .info > h4,
+    .info > h2 {
+        padding-inline: 16px;
+        border-right: 6px solid var(--gold);
+        text-align: center;
+    }
+
+    .info > h4 {
+        border-radius: 16px 16px 0 0;
+    }
+
+    .info > h2 {
+        border-radius: 0 0 16px 16px;
+    }
+}
+
+
+/* ==========================================
+   MVM DAMOH - INSIDE SCHOOL
+   Purple & Yellow Theme
+========================================== */
+
+.mvm-inside-school {
+    --purple: #6336ad;
+    --dark-purple: #432078;
+    --yellow: #ffc928;
+    --light-purple: #f7f3fd;
+    --text: #5f5a68;
+    --border: #e8e2ef;
+
+    padding: 75px 0 85px;
+    background: #ffffff;
+    color: var(--text);
+    font-family: inherit;
+}
+
+.mvm-inside-school * {
+    box-sizing: border-box;
+}
+
+/* INTRODUCTION */
+
+.mvm-inside-school .inside-school-intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 65px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid var(--border);
+}
+
+.mvm-inside-school .inside-school-intro h2 {
+    color: var(--dark-purple);
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.mvm-inside-school .inside-school-intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    color: var(--text);
+}
+
+/* SECTION */
+
+.mvm-inside-school .inside-content-section {
+    margin-bottom: 55px;
+}
+
+.mvm-inside-school .inside-section-title {
+    color: var(--dark-purple);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    padding-bottom: 13px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+}
+
+.mvm-inside-school .inside-section-title::after {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 4px;
+    background: var(--yellow);
+    bottom: -2px;
+    left: 0;
+    border-radius: 5px;
+}
+
+.mvm-inside-school .inside-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--text);
+    margin-bottom: 22px;
+}
+
+/* TABLE WRAPPER */
+
+.mvm-inside-school .inside-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--purple) #f0ebf7;
+}
+
+.mvm-inside-school .inside-table-wrapper::-webkit-scrollbar {
+    height: 6px;
+}
+
+.mvm-inside-school .inside-table-wrapper::-webkit-scrollbar-thumb {
+    background: var(--purple);
+    border-radius: 10px;
+}
+
+/* COMMON TABLE */
+
+.mvm-inside-school .inside-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    background: #fff;
+}
+
+.mvm-inside-school .inside-table th {
+    background: var(--dark-purple);
+    color: #fff;
+    padding: 16px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 3px solid var(--yellow);
+}
+
+.mvm-inside-school .inside-table td {
+    padding: 15px 18px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text);
+    border: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+.mvm-inside-school .inside-table tbody tr:nth-child(even) {
+    background: var(--light-purple);
+}
+
+.mvm-inside-school .inside-table tbody tr:hover {
+    background: #f0e9fc;
+}
+
+.mvm-inside-school .inside-table tbody td:first-child {
+    color: var(--dark-purple);
+    font-weight: 700;
+}
+
+/* HOUSE TABLE */
+
+.mvm-inside-school .house-table {
+    max-width: 850px;
+}
+
+.mvm-inside-school .house-table th,
+.mvm-inside-school .house-table td {
+    text-align: left;
+}
+
+.mvm-inside-school .house-dot {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+    border: 1px solid #ccc;
+}
+
+.mvm-inside-school .house-dot.white {
+    background: #fff;
+}
+
+.mvm-inside-school .house-dot.yellow {
+    background: #ffca28;
+}
+
+.mvm-inside-school .house-dot.green {
+    background: #72b83b;
+}
+
+.mvm-inside-school .house-dot.saffron {
+    background: #ff963d;
+}
+
+/* UNIFORM TABLE */
+
+.mvm-inside-school .uniform-wrapper {
+    border-radius: 5px;
+}
+
+.mvm-inside-school .uniform-table {
+    min-width: 1100px;
+    table-layout: fixed;
+}
+
+.mvm-inside-school .uniform-table th {
+    padding: 16px 12px;
+}
+
+.mvm-inside-school .uniform-table td {
+    padding: 18px 15px;
+    font-size: 13px;
+    line-height: 1.9;
+    vertical-align: top;
+}
+
+.mvm-inside-school .uniform-table th:first-child,
+.mvm-inside-school .uniform-table td:first-child {
+    width: 16%;
+}
+
+.mvm-inside-school .uniform-table th:not(:first-child) {
+    width: 21%;
+}
+
+.mvm-inside-school .uniform-table .day-column {
+    background: #f0eaff;
+    color: var(--dark-purple);
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* SCOPE & REACH */
+
+.mvm-inside-school .scope-section {
+    margin-bottom: 0;
+}
+
+.mvm-inside-school .scope-reach-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.mvm-inside-school .scope-reach-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.mvm-inside-school .scope-reach-table td {
+    width: 25%;
+    text-align: center;
+    padding: 25px 12px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.mvm-inside-school .scope-reach-table td:last-child {
+    border-right: none;
+}
+
+.mvm-inside-school .scope-number {
+    font-size: 35px;
+    font-weight: 800;
+    color: var(--purple);
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.mvm-inside-school .scope-label {
+    color: var(--dark-purple);
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* BREADCRUMB */
+
+.mvm-inside-breadcrumb {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .mvm-inside-school {
+        padding: 60px 0;
+    }
+
+    .mvm-inside-school .inside-school-intro h2 {
+        font-size: 32px;
+    }
+
+    .mvm-inside-school .inside-section-title {
+        font-size: 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .mvm-inside-school {
+        padding: 42px 0 55px;
+    }
+
+    .mvm-inside-school .inside-school-intro {
+        margin-bottom: 45px;
+    }
+
+    .mvm-inside-school .inside-school-intro h2 {
+        font-size: 27px;
+    }
+
+    .mvm-inside-school .inside-school-intro p {
+        font-size: 14px;
+    }
+
+    .mvm-inside-school .inside-content-section {
+        margin-bottom: 40px;
+    }
+
+    .mvm-inside-school .inside-section-title {
+        font-size: 23px;
+        margin-bottom: 16px;
+    }
+
+    .mvm-inside-school .inside-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .mvm-inside-school .inside-table {
+        min-width: 550px;
+    }
+
+    .mvm-inside-school .inside-table th,
+    .mvm-inside-school .inside-table td {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .mvm-inside-school .uniform-table {
+        min-width: 1100px;
+    }
+
+    .mvm-inside-school .scope-reach-table {
+        min-width: 600px;
+    }
+
+    .mvm-inside-school .scope-number {
+        font-size: 28px;
+    }
+
+    .mvm-inside-school .scope-label {
+        font-size: 11px;
+    }
+
+}
+/* ================================
+   MVM CONTACT INFORMATION CARDS
+================================ */
+
+.mvm-contact-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: 100%;
+}
+
+/* Main Card */
+
+.mvm-contact-card {
+    position: relative;
+    background: #ffffff;
+    padding: 28px 25px;
+    border-radius: 12px;
+    border: 1px solid #eee8f5;
+    box-shadow: 0 5px 25px rgba(50, 30, 80, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+/* Top Border */
+
+.mvm-contact-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #54247e, #f5c518);
+}
+
+.mvm-contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(50, 30, 80, 0.14);
+}
+
+/* Card Heading */
+
+.mvm-contact-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #eee8f5;
+}
+
+.mvm-contact-card-heading h4 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #54247e;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Heading Icon */
+
+.mvm-contact-icon {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5effa;
+    color: #54247e;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.mvm-contact-card:hover .mvm-contact-icon {
+    background: #54247e;
+    color: #ffffff;
+}
+
+/* Contact Details */
+
+.mvm-contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-bottom: 17px;
+}
+
+.mvm-contact-detail:last-child {
+    margin-bottom: 0;
+}
+
+.mvm-contact-detail > i {
+    color: #54247e;
+    font-size: 16px;
+    min-width: 18px;
+    margin-top: 4px;
+}
+
+.mvm-contact-detail p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #55515c;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.mvm-contact-detail p strong {
+    color: #30243b;
+    font-weight: 700;
+}
+
+/* Contact Links */
+
+.mvm-contact-detail a {
+    color: #54247e;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.mvm-contact-detail a:hover {
+    color: #d5a900;
+    text-decoration: underline;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 991px) {
+
+    .mvm-contact-cards {
+        margin-top: 30px;
+    }
+
+    .mvm-contact-card {
+        padding: 25px 22px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .mvm-contact-cards {
+        gap: 20px;
+    }
+
+    .mvm-contact-card {
+        padding: 22px 18px;
+        border-radius: 10px;
+    }
+
+    .mvm-contact-card-heading {
+        gap: 11px;
+        margin-bottom: 18px;
+    }
+
+    .mvm-contact-card-heading h4 {
+        font-size: 17px;
+    }
+
+    .mvm-contact-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 18px;
+    }
+
+    .mvm-contact-detail {
+        gap: 10px;
+        margin-bottom: 14px;
+    }
+
+    .mvm-contact-detail p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+
+/* =================================
+   MVM CINEMATIC CAMPUS SECTION
+================================= */
+
+.mvm-campus-section {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-top: 25px;
+    background: #251333;
+}
+
+/* SLIDER */
+
+.mvm-campus-slider {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.mvm-campus-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1.2s ease, visibility 1.2s ease;
+}
+
+.mvm-campus-slide.active {
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
+}
+
+.mvm-campus-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1);
+    transition: transform 5s ease;
+}
+
+.mvm-campus-slide.active img {
+    transform: scale(1.10);
+}
+
+/* DARK OVERLAY */
+
+.mvm-campus-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    background: linear-gradient(
+        90deg,
+        rgba(25, 12, 39, 0.90) 0%,
+        rgba(35, 17, 53, 0.72) 45%,
+        rgba(35, 17, 53, 0.12) 100%
+    );
+}
+
+/* CONTENT */
+
+.mvm-campus-content {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    max-width: 570px;
+    padding: 15px;
+    animation: campusContentIn 1s ease;
+}
+
+.mvm-campus-subtitle {
+    display: inline-block;
+    color: #f4cc32;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.mvm-campus-content h2 {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.mvm-campus-content h2 span {
+    color: #f4cc32;
+}
+
+.mvm-campus-content p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 490px;
+    margin-bottom: 27px;
+}
+
+/* BUTTON */
+
+.mvm-campus-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 25px;
+    background: #f4cc32;
+    color: #38204f !important;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 5px;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+.mvm-campus-btn:hover {
+    background: #ffffff;
+    color: #54247e !important;
+}
+
+.mvm-campus-btn i {
+    transition: transform 0.3s ease;
+}
+
+.mvm-campus-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* SLIDER CONTROLS */
+
+.mvm-campus-controls {
+    position: absolute;
+    z-index: 4;
+    right: 45px;
+    bottom: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mvm-campus-controls button {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mvm-campus-controls button:hover {
+    background: #f4cc32;
+    color: #38204f;
+    border-color: #f4cc32;
+}
+
+/* PAGINATION */
+
+.mvm-campus-pagination {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.mvm-campus-pagination span {
+    width: 9px;
+    height: 9px;
+    border-radius: 20px;
+    background: #ffffff;
+    opacity: 0.55;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mvm-campus-pagination span.active {
+    width: 25px;
+    background: #f4cc32;
+    opacity: 1;
+}
+
+/* BOTTOM ACCENT */
+
+.mvm-campus-bottom-line {
+    position: absolute;
+    z-index: 4;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        #54247e,
+        #f4cc32,
+        #54247e
+    );
+}
+
+/* ANIMATION */
+
+@keyframes campusContentIn {
+    from {
+        opacity: 0;
+        transform: translate(0, -43%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(0, -50%);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .mvm-campus-section {
+        height: 390px;
+    }
+
+    .mvm-campus-content {
+        left: 5%;
+        max-width: 520px;
+    }
+
+    .mvm-campus-content h2 {
+        font-size: 40px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+    .mvm-campus-section {
+        height: 390px;
+        border-radius: 8px;
+    }
+
+    .mvm-campus-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(25, 12, 39, 0.88),
+            rgba(35, 17, 53, 0.48)
+        );
+    }
+
+    .mvm-campus-content {
+        left: 0;
+        right: 0;
+        padding: 25px;
+        max-width: 100%;
+    }
+
+    .mvm-campus-subtitle {
+        font-size: 10px;
+        letter-spacing: 1.3px;
+    }
+
+    .mvm-campus-content h2 {
+        font-size: 34px;
+    }
+
+    .mvm-campus-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .mvm-campus-controls {
+        right: 20px;
+        bottom: 22px;
+        gap: 10px;
+    }
+
+    .mvm-campus-controls button {
+        width: 33px;
+        height: 33px;
+    }
+
 }
