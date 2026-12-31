@@ -36932,3 +36932,185 @@ TABLET AND MOBILE
         min-height: 190px;
     }
 }
+
+
+/* =========================================
+   MVM SCHOOL CALENDAR
+   PURPLE + YELLOW THEME
+========================================= */
+
+.mvm-school-calendar {
+    padding: 65px 0 75px;
+    background: #f8f6fc;
+    position: relative;
+}
+
+/* Heading Card */
+
+.calendar-pdf-heading {
+    max-width: 650px;
+    margin: 0 auto;
+    background: #fff;
+    border: 1px solid #e9e1f5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(53, 32, 107, .08);
+}
+
+.calendar-pdf-heading h4 {
+    background: linear-gradient(100deg, #35206b, #50348b);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 15px 20px;
+    margin: 0;
+    border-left: 5px solid #f4c430;
+    letter-spacing: .2px;
+}
+
+/* Header Table */
+
+.calendar-header-table {
+    width: calc(100% - 40px);
+    margin: 18px 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.calendar-header-table th {
+    background: #f4c430;
+    color: #35206b;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 12px 10px;
+    border: 1px solid #e9bd2e;
+}
+
+.calendar-header-table th:first-child {
+    border-radius: 6px 0 0 6px;
+}
+
+.calendar-header-table th:last-child {
+    border-radius: 0 6px 6px 0;
+}
+
+/* Notice */
+
+.calendar-notice {
+    text-align: center;
+    margin: 20px auto 5px;
+    padding: 11px 18px;
+    max-width: 650px;
+    background: #fff8df;
+    border-left: 4px solid #f4c430;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.calendar-notice strong {
+    color: #35206b;
+    font-weight: 800;
+}
+
+.calendar-notice span {
+    color: #795b13;
+    font-weight: 600;
+}
+
+/* Page Title */
+
+.calendar-page-title {
+    text-align: center;
+    color: #35206b;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 20px 0 12px;
+    position: relative;
+}
+
+.calendar-page-title::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #f4c430;
+    border-radius: 5px;
+    margin: 8px auto 0;
+}
+
+/* PDF Viewer */
+
+.calendar-pdf-viewer {
+    width: 100%;
+    max-width: 900px;
+    height: 680px;
+    margin: 0 auto;
+    background: #302052;
+    border: 5px solid #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(53, 32, 107, .17);
+    position: relative;
+}
+
+.calendar-pdf-viewer iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: #302052;
+}
+
+/* Responsive */
+
+@media(max-width: 991px) {
+
+    .calendar-pdf-viewer {
+        height: 600px;
+    }
+}
+
+@media(max-width: 767px) {
+
+    .mvm-school-calendar {
+        padding: 45px 0 55px;
+    }
+
+    .calendar-pdf-heading h4 {
+        font-size: 13px;
+        padding: 13px 14px;
+    }
+
+    .calendar-header-table {
+        width: calc(100% - 24px);
+        margin: 12px;
+    }
+
+    .calendar-header-table th {
+        font-size: 11px;
+        padding: 10px 5px;
+    }
+
+    .calendar-notice {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .calendar-pdf-viewer {
+        height: 550px;
+        border-width: 3px;
+        border-radius: 8px;
+    }
+}
+
+@media(max-width: 480px) {
+
+    .calendar-pdf-viewer {
+        height: 480px;
+    }
+
+    .calendar-page-title {
+        font-size: 15px;
+    }
+}
