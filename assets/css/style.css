@@ -37114,3 +37114,595 @@ TABLET AND MOBILE
         font-size: 15px;
     }
 }
+
+
+/* ==========================================
+   MVM DAMOH - FACULTY PAGE
+   Purple & Yellow Theme
+========================================== */
+
+.mvm-faculty-section {
+    --fac-purple: #512477;
+    --fac-dark: #32134f;
+    --fac-light: #f7f4fb;
+    --fac-yellow: #f5c542;
+    --fac-text: #514b59;
+    background: #faf9fc;
+    padding: 85px 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--fac-text);
+}
+
+.mvm-faculty-section .container {
+    max-width: 1140px;
+}
+
+/* Heading */
+
+.fac-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 48px;
+}
+
+.fac-subtitle {
+    display: inline-block;
+    color: var(--fac-purple);
+    background: #eee5f7;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.fac-heading h2 {
+    color: var(--fac-dark);
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.fac-heading p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Introduction */
+
+.fac-intro {
+    background: #fff;
+    padding: 32px 38px;
+    border-radius: 14px;
+    border-left: 5px solid var(--fac-yellow);
+    box-shadow: 0 8px 35px rgba(49, 20, 78, .06);
+    margin-bottom: 38px;
+}
+
+.fac-intro h3 {
+    color: var(--fac-purple);
+    font-size: 23px;
+    font-weight: 750;
+    margin-bottom: 13px;
+}
+
+.fac-intro p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Principal */
+
+.fac-principal-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: linear-gradient(115deg, #32134f, #60328a);
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 65px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(49, 19, 79, .15);
+}
+
+.fac-principal-card::after {
+    content: "";
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border: 35px solid rgba(255,255,255,.05);
+    border-radius: 50%;
+    right: -70px;
+    bottom: -120px;
+}
+
+.fac-principal-image {
+    flex: 0 0 190px;
+    height: 210px;
+    border: 5px solid var(--fac-yellow);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.fac-principal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fac-principal-content {
+    position: relative;
+    z-index: 1;
+}
+
+.fac-role {
+    color: var(--fac-yellow);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.fac-principal-content h3 {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 10px 0 5px;
+}
+
+.fac-principal-content h5 {
+    color: var(--fac-yellow);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.fac-principal-content p {
+    color: #eee7f5;
+    font-size: 14px;
+    margin-bottom: 7px;
+    line-height: 1.7;
+}
+
+.fac-principal-line {
+    width: 55px;
+    height: 3px;
+    background: var(--fac-yellow);
+    margin: 14px 0;
+}
+
+/* Section Blocks */
+
+.fac-block {
+    margin-bottom: 65px;
+}
+
+.fac-block-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.fac-block-heading > span {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--fac-purple);
+    color: var(--fac-yellow);
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 12px;
+}
+
+.fac-block-heading h3 {
+    color: var(--fac-dark);
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0 0 5px;
+}
+
+.fac-block-heading p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Teaching Count Table */
+
+.fac-count-table-wrap {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px rgba(49, 20, 78, .06);
+}
+
+.fac-count-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.fac-count-table th {
+    background: var(--fac-purple);
+    color: #fff;
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 13px;
+    letter-spacing: .5px;
+}
+
+.fac-count-table th:last-child,
+.fac-count-table td:last-child {
+    text-align: center;
+    width: 150px;
+}
+
+.fac-count-table td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #eeeaf2;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.fac-count-table tbody tr:nth-child(even) {
+    background: #f8f5fb;
+}
+
+.fac-count-table tbody tr:hover {
+    background: #f0e8f8;
+}
+
+.fac-count-table tfoot td {
+    background: #fff5d9;
+    color: var(--fac-dark);
+    font-weight: 800;
+    border-bottom: 0;
+    border-top: 2px solid var(--fac-yellow);
+    padding: 16px 20px;
+}
+
+/* Staff Directory */
+
+.fac-directory-block {
+    margin-bottom: 55px;
+}
+
+.fac-search-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.fac-search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 430px;
+    max-width: 100%;
+    background: #fff;
+    border: 1px solid #e9e2f0;
+    border-radius: 9px;
+    padding: 0 16px;
+    height: 48px;
+}
+
+.fac-search-box i {
+    color: var(--fac-purple);
+}
+
+.fac-search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #352343;
+    font-size: 13px;
+    background: transparent;
+}
+
+#facSearchCount {
+    color: var(--fac-purple);
+    background: #eee5f7;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+/* Staff Table */
+
+.fac-directory-wrap {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px rgba(49, 20, 78, .06);
+    overflow-x: auto;
+}
+
+.fac-directory-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.fac-directory-table thead th {
+    background: var(--fac-purple);
+    color: #fff;
+    padding: 17px 15px;
+    font-size: 12px;
+    text-align: left;
+    letter-spacing: .5px;
+}
+
+.fac-directory-table tbody td {
+    padding: 15px;
+    font-size: 13px;
+    border-bottom: 1px solid #eeeaf2;
+    color: #514b59;
+}
+
+.fac-directory-table tbody tr:nth-child(even) {
+    background: #faf8fc;
+}
+
+.fac-directory-table tbody tr:hover {
+    background: #f2eafa;
+}
+
+.fac-directory-table tbody td:first-child {
+    color: var(--fac-purple);
+    font-weight: 800;
+    width: 65px;
+}
+
+.fac-directory-table tbody td:nth-child(2) {
+    color: var(--fac-dark);
+    font-weight: 700;
+}
+
+.fac-directory-table tbody td:nth-child(3) {
+    color: var(--fac-purple);
+    font-weight: 600;
+}
+
+.fac-no-results {
+    display: none;
+    text-align: center;
+    padding: 35px 10px;
+    color: var(--fac-purple);
+    font-weight: 600;
+}
+
+/* Pagination */
+
+.fac-pagination-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 5px 0;
+}
+
+#fac-pager-info {
+    font-size: 12px;
+    color: #716879;
+    margin: 0;
+}
+
+#fac-pager {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+#fac-pager button {
+    min-width: 36px;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #e5ddec;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--fac-purple);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+#fac-pager button:hover:not(:disabled),
+#fac-pager button[aria-current="page"] {
+    background: var(--fac-purple);
+    color: #fff;
+    border-color: var(--fac-purple);
+}
+
+#fac-pager button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+/* Salary Card */
+
+.fac-salary-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 32px;
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee7f4;
+    border-top: 4px solid var(--fac-yellow);
+    box-shadow: 0 8px 30px rgba(49, 20, 78, .05);
+}
+
+.fac-salary-icon {
+    width: 55px;
+    height: 55px;
+    flex: 0 0 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee5f7;
+    color: var(--fac-purple);
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.fac-salary-content > span {
+    color: var(--fac-purple);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+.fac-salary-content h3 {
+    color: var(--fac-dark);
+    font-size: 22px;
+    font-weight: 800;
+    margin: 8px 0 12px;
+}
+
+.fac-salary-content p {
+    color: var(--fac-text);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .mvm-faculty-section {
+        padding: 55px 0;
+    }
+
+    .fac-heading h2 {
+        font-size: 27px;
+    }
+
+    .fac-intro {
+        padding: 24px 20px;
+    }
+
+    .fac-principal-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+        gap: 22px;
+    }
+
+    .fac-principal-image {
+        width: 150px;
+        height: 170px;
+        flex-basis: auto;
+    }
+
+    .fac-principal-content h3 {
+        font-size: 25px;
+    }
+
+    .fac-block-heading h3 {
+        font-size: 20px;
+    }
+
+    .fac-search-area {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .fac-search-box {
+        width: 100%;
+    }
+
+    #facSearchCount {
+        align-self: flex-start;
+    }
+
+    .fac-pagination-area {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .fac-salary-card {
+        padding: 23px 18px;
+        gap: 14px;
+    }
+
+    .fac-salary-icon {
+        width: 43px;
+        height: 43px;
+        flex-basis: 43px;
+        font-size: 18px;
+    }
+
+    .fac-count-table-wrap {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .fac-salary-card {
+        flex-direction: column;
+    }
+}
+
+.fac-count-table-wrap {
+    max-height: 400px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #fff;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px rgba(49, 20, 78, .06);
+    position: relative;
+}
+
+/* Sticky Header */
+.fac-count-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #512477;
+    color: #fff;
+    padding: 16px 20px;
+}
+
+/* Table Footer Always Bottom */
+.fac-count-table tfoot td {
+    position: sticky;
+    bottom: 0;
+    z-index: 4;
+    background: #fff2c9;
+    color: #32134f;
+    font-weight: 800;
+    padding: 16px 20px;
+    border-top: 2px solid #f5c542;
+}
+
+/* Scrollbar */
+.fac-count-table-wrap::-webkit-scrollbar {
+    width: 7px;
+}
+
+.fac-count-table-wrap::-webkit-scrollbar-track {
+    background: #f1eaf7;
+}
+
+.fac-count-table-wrap::-webkit-scrollbar-thumb {
+    background: #512477;
+    border-radius: 10px;
+}
+
+.fac-count-table-wrap::-webkit-scrollbar-thumb:hover {
+    background: #f5c542;
+}
